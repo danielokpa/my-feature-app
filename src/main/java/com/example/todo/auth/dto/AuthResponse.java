@@ -1,5 +1,14 @@
 package com.example.todo.auth.dto;
 
-public class AuthResponse {
-    
+import com.example.todo.common.enums.Role;
+
+import java.util.UUID;
+
+public record AuthResponse(
+        String accessToken,
+        String tokenType,
+        UUID userId,
+        String email,
+        Role role
+) {
 }
